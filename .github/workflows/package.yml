@@ -16,6 +16,7 @@ permissions:
 env:
   REGISTRY: ghcr.io
   BACKEND_IMAGE_NAME: ${{ github.repository }}-backend # dev5-webapp-ws26-backend
+  FRONTEND_IMAGE_NAME: ${{ github.repository }}-backend
 
 
 jobs:
